@@ -1,0 +1,6 @@
+{
+  "name": "Warm Hearth Restaurant",
+  "description": "A premium, elegant, and modern restaurant website with interactive menu filters, online reservation form, customer reviews, special offers, and rich visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
